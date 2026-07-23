@@ -135,6 +135,32 @@ function ConditionalField({
 
 /* ── Main component ──────────────────────────────────────────────────────── */
 
+function SelectWrapper({
+  id, value, onChange, children, hasError = false,
+}: {
+  id: string; value: string;
+  onChange: React.ChangeEventHandler<HTMLSelectElement>;
+  children: React.ReactNode; hasError?: boolean;
+}) {
+  return (
+    <div className="relative">
+      <select
+        id={id}
+        value={value}
+        onChange={onChange}
+        className={cn(inputCls(hasError), "appearance-none pr-10 cursor-pointer")}
+      >
+        {children}
+      </select>
+      <ChevronDown
+        size={16}
+        aria-hidden="true"
+        className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-ink-soft/60"
+      />
+    </div>
+  );
+}
+
 export function BookingForm() {
   const [values, setValues]       = useState<FormValues>(INITIAL);
   const [errors, setErrors]       = useState<FormErrors>({});
@@ -224,30 +250,6 @@ export function BookingForm() {
   const isWorkshop  = values.purpose === "workshop-reservation";
 
   /* ── Shared native select wrapper ─────────────────────────────────────── */
-  const SelectWrapper = ({
-    id, value, onChange, children, hasError = false,
-  }: {
-    id: string; value: string;
-    onChange: React.ChangeEventHandler<HTMLSelectElement>;
-    children: React.ReactNode; hasError?: boolean;
-  }) => (
-    <div className="relative">
-      <select
-        id={id}
-        value={value}
-        onChange={onChange}
-        className={cn(inputCls(hasError), "appearance-none pr-10 cursor-pointer")}
-      >
-        {children}
-      </select>
-      <ChevronDown
-        size={16}
-        aria-hidden="true"
-        className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-ink-soft/60"
-      />
-    </div>
-  );
-
   return (
     /*
      * motion.div + layout: framer-motion animates the card's height change when
@@ -353,7 +355,7 @@ export function BookingForm() {
           >
             <option value="" disabled>Select a purpose…</option>
             <option value="portrait-inquiry">Portrait Inquiry</option>
-            <option value="school-program">School Program</option>
+            <option value="school-program">Life Coaching</option>
             <option value="workshop-reservation">Workshop Reservation</option>
             <option value="general-question">General Question</option>
           </SelectWrapper>

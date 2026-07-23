@@ -3,7 +3,7 @@ import { Cormorant_Garamond, Montserrat, Allura } from "next/font/google";
 import "./globals.css";
 
 /*
- * HABibi brand fonts — see THEME_GUIDE.md section 3
+ * Biolivier for Gifts brand fonts.
  *
  * Each font is loaded with a CSS variable so Tailwind v4's @theme inline
  * can reference it via var(--font-cormorant) etc.
@@ -39,29 +39,29 @@ const allura = Allura({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXTAUTH_URL || "http://localhost:3000"),
-  title: "Claire Olivier | HABibi — Art, Animals & Wellbeing",
+  title: "Biolivier for Gifts | Claire Olivier",
   description:
-    "Where Art, Animals and Well-being Create Connection and Healing. " +
-    "HABibi offers animal-assisted therapy, fine art education programmes, " +
-    "and bespoke pet portraiture — bringing heart, healing, and creativity " +
-    "to families and schools in Doha, Qatar.",
+    "Where Art, Animals and Well-being Create Connection. " +
+    "Biolivier for Gifts offers animal-assisted life coaching programmes, " +
+    "and bespoke pet portraiture — bringing heart and creativity " +
+    "to families in Doha, Qatar.",
   icons: {
     icon: "/assets/logo/logo-icon.png",
   },
   openGraph: {
-    title: "Claire Olivier | HABibi — Art, Animals & Wellbeing",
+    title: "Biolivier for Gifts | Claire Olivier",
     description:
-      "Where Art, Animals and Well-being Create Connection and Healing. " +
-      "HABibi offers animal-assisted therapy, fine art education programmes, " +
+      "Where Art, Animals and Well-being Create Connection. " +
+      "Biolivier for Gifts offers animal-assisted life coaching programmes, " +
       "and bespoke pet portraiture.",
     url: "https://habibi-claire.com",
-    siteName: "HABibi by Claire Olivier",
+    siteName: "Biolivier for Gifts",
     images: [
       {
         url: "/assets/logo/logo-primary.png",
         width: 800,
         height: 800,
-        alt: "Claire Olivier - HABibi Logo",
+        alt: "Biolivier for Gifts logo",
       },
     ],
     locale: "en_US",

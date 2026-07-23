@@ -32,7 +32,7 @@ export interface BrandCardProps {
 }
 
 /**
- * HABibi surface card.
+ * Biolivier surface card.
  *
  * Shape:   radius-lg (20px)                       — THEME_GUIDE section 6
  * Border:  1px border-soft                        — THEME_GUIDE section 6

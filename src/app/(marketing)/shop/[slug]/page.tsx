@@ -36,10 +36,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .where(eq(products.slug, slug))
     .limit(1);
 
-  if (!product) return { title: "Product Not Found | HABibi Shop" };
+  if (!product) return { title: "Product Not Found | Biolivier for Gifts Shop" };
 
   return {
-    title: `${product.name} | HABibi Shop | Claire Olivier`,
+    title: `${product.name} | Biolivier for Gifts Shop | Claire Olivier`,
     description: product.description ?? undefined,
   };
 }

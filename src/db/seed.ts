@@ -25,55 +25,55 @@ const db  = drizzle(sql);
 
 const SEED_PRODUCTS = [
   {
-    name:        'Sage Linen Tote Bag',
+    name:        'Falcon Tote Bag',
     slug:        'sage-linen-tote-bag',
     category:    'tote-bags',
-    description: 'A generously sized tote in natural linen, screen-printed with Claire\'s signature botanical motif in sage green. Sturdy enough for the souk, beautiful enough for anywhere.',
+    description: 'A generously sized tote featuring Claire\'s falcon artwork. Practical enough for everyday errands and special enough to carry a piece of the collection with you.',
     price:       8500,   // QAR 85.00
     imageUrl:    '/assets/shop/product-tote.jpg',
     inStock:     true,
   },
   {
-    name:        'Botanical Ceramic Mug',
+    name:        'Sophie Mug',
     slug:        'botanical-ceramic-mug',
     category:    'mugs',
-    description: 'A hand-finished ceramic mug featuring Claire\'s illustrated quail-and-botanicals design in warm earth tones. Dishwasher safe; holds a generous 350 ml.',
+    description: 'A ceramic mug featuring Sophie artwork from Claire\'s portrait collection. Designed as a warm, practical gift for animal lovers.',
     price:       6500,   // QAR 65.00
     imageUrl:    '/assets/shop/product-mug.jpg',
     inStock:     true,
   },
   {
-    name:        'HABibi Wellbeing Journal',
+    name:        'Cat Planner',
     slug:        'habibi-wellbeing-journal',
     category:    'planners-journals',
-    description: 'A guided wellbeing journal with a cream linen cover, gold-foil HABibi wordmark, and 180 pages of prompted reflection, gratitude, and creative space — designed to sit beautifully on any desk.',
+    description: 'A planner featuring Claire\'s cat artwork, with room for notes, plans, and creative ideas — designed to sit beautifully on any desk.',
     price:       12000,  // QAR 120.00
     imageUrl:    '/assets/shop/product-journal.jpg',
     inStock:     true,
   },
   {
-    name:        'Animal Connection Card Set',
+    name:        'Greeting Card',
     slug:        'animal-connection-card-set',
     category:    'cards',
-    description: 'A set of 10 illustrated greeting cards, each featuring one of Claire\'s hand-drawn animal portraits on 350gsm art card. Blank inside; presented in a kraft sleeve.',
+    description: 'A greeting card featuring Claire\'s animal artwork on quality card stock. Blank inside for personal messages.',
     price:       4500,   // QAR 45.00
     imageUrl:    '/assets/shop/product-cards.jpg',
     inStock:     true,
   },
   {
-    name:        'Qatar Heritage Falcon Print',
+    name:        'Falcon Phone Case',
     slug:        'qatar-heritage-falcon-print',
     category:    'qatar-heritage',
-    description: 'A limited-edition giclée print of Claire\'s detailed graphite and pastel study of a Qatari Saker falcon — part of the HABibi Qatar Heritage Collection. Ships flat, ready to frame at A3.',
+    description: 'A phone case featuring Claire\'s falcon artwork, made for everyday use and gifting.',
     price:       18500,  // QAR 185.00
     imageUrl:    '/assets/shop/product-heritage.jpg',
     inStock:     true,
   },
   {
-    name:        'Cream & Sage Linen Cushion',
+    name:        'Sophie Cushion',
     slug:        'cream-sage-linen-cushion',
     category:    'home-essentials',
-    description: 'A 45 × 45 cm cushion cover in natural cream linen, embroidered with a small sage-green paw motif. Zip fastening; cushion pad not included.',
+    description: 'A soft cushion cover featuring Sophie artwork from Claire\'s portrait collection. Zip fastening; cushion pad not included.',
     price:       14500,  // QAR 145.00
     imageUrl:    '/assets/shop/product-home.jpg',
     inStock:     true,

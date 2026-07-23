@@ -13,7 +13,6 @@ import {
 } from "@/components/ui/table";
 import { Plus, Edit2, Trash2, AlertCircle, X, Upload } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { cn } from "@/lib/utils";
 
 interface Product {
   id: number;
@@ -39,6 +38,10 @@ const CATEGORY_MAP = {
   "qatar-heritage": "Qatar Heritage Collection",
   "home-essentials": "Home Essentials",
 } as const;
+
+function getErrorMessage(error: unknown, fallback: string) {
+  return error instanceof Error ? error.message : fallback;
+}
 
 export function ProductManager({ initialProducts }: ProductManagerProps) {
   const [productsList, setProductsList] = useState<Product[]>(initialProducts);
@@ -90,10 +93,13 @@ export function ProductManager({ initialProducts }: ProductManagerProps) {
       if (!res.ok) {
         throw new Error("Failed to upload image");
       }
-      const data = await res.json();
+      const data = await res.json() as { imageUrl?: string };
+      if (!data.imageUrl) {
+        throw new Error("Upload completed without an image URL");
+      }
       setImageUrl(data.imageUrl);
-    } catch (err: any) {
-      setError(err.message || "Failed to upload image. Please try again.");
+    } catch (err: unknown) {
+      setError(getErrorMessage(err, "Failed to upload image. Please try again."));
     } finally {
       setIsUploading(false);
     }
@@ -184,7 +190,7 @@ export function ProductManager({ initialProducts }: ProductManagerProps) {
         setProductsList((prev) => [created, ...prev]);
       }
       setIsOpen(false);
-    } catch (err) {
+    } catch {
       setError("An error occurred. Check that the slug is unique and try again.");
     } finally {
       setIsLoading(false);
@@ -204,7 +210,7 @@ export function ProductManager({ initialProducts }: ProductManagerProps) {
       if (!res.ok) throw new Error("Failed to delete product");
 
       setProductsList((prev) => prev.filter((p) => p.id !== prodId));
-    } catch (err) {
+    } catch {
       alert("Failed to delete product. Please try again.");
     }
   };

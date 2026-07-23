@@ -74,7 +74,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     async session({ session, token }) {
       if (session.user) {
         // Add custom property to user object
-        (session.user as any).role = token.role;
+        (session.user as typeof session.user & { role?: unknown }).role = token.role;
       }
       return session;
     },

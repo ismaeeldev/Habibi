@@ -39,7 +39,7 @@ const QUOTE = "Quote on request";
  * (requires the parent grid cell to pass h-full through to this component).
  *
  * Price display:
- *   numeric → large Cormorant Garamond in deep-pine ("QAR 750")
+ *   numeric → large Cormorant Garamond in deep-pine ("QAR 2000")
  *   quote   → italic terracotta ("Quote on request")
  */
 export function PricingTierCard({

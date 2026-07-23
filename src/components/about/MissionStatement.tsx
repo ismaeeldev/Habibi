@@ -12,12 +12,12 @@ const STEP = motionTokens.staggerChildren;
  *
  *   1. Mission paragraph — first-person prose, original paraphrase of the
  *      FEATURE_SRS §7 mission statement. Keeps the four pillars (animal
- *      therapy, education, art, wellbeing) without repeating the source text.
+ *      animal connection, life coaching, art, wellbeing) without repeating the source text.
  *
  *   2. Pull-quote — brand-owned tagline verbatim from FEATURE_SRS §7:
- *      "Every soul deserves to be seen. Every connection has the power to heal."
+ *      "Every soul deserves to be seen. Every connection can support growth."
  *      Rendered large in Allura (font-script) with a ♡ accent and attribution.
- *      Safe to use as-is: this is HABibi's own copy, not third-party prose.
+ *      Safe to use as-is: this is original brand copy, not third-party prose.
  *
  * THEME_GUIDE §2: sand bg; rosewood for pull-quote; deep-pine for headings.
  * THEME_GUIDE §3: font-heading for accent heading; font-body for prose;
@@ -46,26 +46,26 @@ export function MissionStatement() {
             id="mission-heading"
             className="mt-4 font-heading text-3xl font-medium leading-tight text-deep-pine md:text-4xl"
           >
-            Where Healing Begins
+            Where Connection Begins
           </h2>
         </FadeIn>
 
         {/* ── Mission paragraph — original paraphrase of FEATURE_SRS §7 ── */}
         {/*
          * Source (paraphrase target):
-         *   "Through animal therapy, education and art, I support wellbeing,
+         *   "Through animal connection, life coaching and art, I support wellbeing,
          *   understanding and growth — for both people and animals. My work is
          *   guided by compassion, creativity and the belief that every connection
-         *   has the power to heal."
+         *   can support growth."
          *
          * This paragraph restates the same intent in original phrasing: same
-         * four pillars (therapy, education, art, wellbeing/growth), same values
-         * (compassion, creativity), same belief (connection heals).
+         * four pillars (animal connection, life coaching, art, wellbeing/growth), same values
+         * (compassion, creativity), same belief (connection supports growth).
          */}
         <FadeIn variant="fadeUp" delay={STEP * 2}>
           <p className="mx-auto mt-7 max-w-2xl font-body text-base leading-relaxed text-ink md:text-lg">
-            At HABibi, I bring together animal therapy, inclusive education, and
-            the language of art to nurture wellbeing, deepen understanding, and
+            At Biolivier for Gifts, I bring together animal connection, life coaching, and the
+            language of art to nurture wellbeing, deepen understanding, and
             support growth — in the people I work with and in the animals who are
             generous partners in that process. Compassion and creativity guide
             everything I do, rooted in the quiet certainty that when we create
@@ -100,20 +100,20 @@ export function MissionStatement() {
 
         {/* ── Pull-quote — verbatim brand tagline from FEATURE_SRS §7 ────── */}
         {/*
-         * This exact phrase is HABibi's own brand-owned tagline — safe to
+         * This exact phrase is original brand-owned copy — safe to
          * reproduce verbatim (unlike third-party press copy which we paraphrase).
          * Rendered in Allura (font-script) per FEATURE_SRS §7 + THEME_GUIDE §3.
          * Two short lines kept under ~8 words each per THEME_GUIDE §3 rule.
          */}
         <FadeIn variant="fadeUp" delay={STEP * 4}>
-          <blockquote className="mt-8" aria-label="HABibi brand philosophy">
+          <blockquote className="mt-8" aria-label="Biolivier for Gifts philosophy">
             <p
               className="font-script leading-[1.25] text-rosewood"
               style={{ fontSize: "clamp(1.75rem, 4vw, 2.75rem)" }}
             >
               Every soul deserves to be seen.
               <br />
-              Every connection has the power to heal.
+              Every connection can support growth.
             </p>
             <cite className="mt-4 block font-body text-xs not-italic tracking-[0.16em] text-ink-soft/70 uppercase">
               — Claire Olivier

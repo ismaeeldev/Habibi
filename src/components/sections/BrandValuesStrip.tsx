@@ -27,15 +27,15 @@ const VALUES: BrandValue[] = [
   },
   {
     icon: Heart,
-    title: "Well-being & Healing",
+    title: "Well-being & Growth",
     /* THEME_GUIDE §1 verbatim */
     description: "Supporting emotional well-being, growth, and inner balance.",
   },
   {
     icon: BookOpen,
-    title: "Education & Growth",
+    title: "Life Coaching & Growth",
     /* THEME_GUIDE §1 verbatim */
-    description: "Inspiring learning, curiosity, and personal development.",
+    description: "Inspiring confidence, curiosity, and personal development.",
   },
 ];
 

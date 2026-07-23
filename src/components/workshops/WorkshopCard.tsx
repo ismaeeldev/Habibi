@@ -185,7 +185,7 @@ export function WorkshopCard({
                 "bg-deep-pine text-cream",
               )}
             >
-              Reserve Your Spot
+              Ask About Kits
             </MotionCTALink>
           </div>
 

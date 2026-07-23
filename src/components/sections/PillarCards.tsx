@@ -2,6 +2,7 @@ import { PawPrint, BookOpen, Palette, ShoppingBag } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { FadeIn } from "@/components/layout/FadeIn";
 import { BrandCard } from "@/components/ui/BrandCard";
+import { Badge } from "@/components/ui/Badge";
 import { SectionEyebrow } from "@/components/ui/SectionEyebrow";
 import { motionTokens } from "@/lib/motion";
 
@@ -12,11 +13,12 @@ interface Pillar {
   description: string;
   href: string;
   icon: LucideIcon;
+  status?: string;
 }
 
 const PILLARS: Pillar[] = [
   {
-    title: "HABibi for Homes",
+    title: "Biolivier for Homes",
     description:
       "Bespoke pet portraits in graphite, colour pencil, and mixed media — " +
       "celebrating the animals who are already part of your family.",
@@ -24,26 +26,28 @@ const PILLARS: Pillar[] = [
     icon: PawPrint,
   },
   {
-    title: "HABibi for Children & Teens",
+    title: "Life Coaching for Children & Teens",
     description:
-      "Animal-assisted education programmes that bring curiosity, focus, and " +
-      "joy into the classroom through therapeutic quails and creative art.",
+      "Animal-assisted life coaching programmes that bring curiosity, focus, and " +
+      "joy through gentle quails and creative art.",
     href: "/education",
     icon: BookOpen,
+    status: "Coming soon",
   },
   {
-    title: "HABibi for Health & Growth",
+    title: "Creative Arts Kits & Workshops",
     description:
-      "Watercolour workshops and animal-therapy sessions for adults and teens " +
-      "seeking balance, self-expression, and a gentler way to heal.",
+      "Free workshops when you purchase a creative arts kit. These sessions " +
+      "balance self-expression and acceptance through life coaching.",
     href: "/workshops",
     icon: Palette,
+    status: "Coming soon",
   },
   {
     title: "Shop the Collection",
     description:
       "Totes, mugs, journals, and greeting cards — carry a piece of the " +
-      "HABibi world wherever you go.",
+      "Biolivier world wherever you go.",
     href: "/shop",
     icon: ShoppingBag,
   },
@@ -85,7 +89,7 @@ export function PillarCards() {
         {/* ── Section header ──────────────────────────────────────────── */}
         <div className="mb-12 text-center">
           <FadeIn variant="fadeUp">
-            <SectionEyebrow showHeart>Explore HABibi</SectionEyebrow>
+            <SectionEyebrow showHeart>Explore Biolivier</SectionEyebrow>
           </FadeIn>
           <FadeIn variant="fadeUp" delay={STEP}>
             <h2
@@ -147,6 +151,12 @@ export function PillarCards() {
                     <h3 className="font-heading text-xl font-medium leading-tight text-deep-pine md:text-2xl">
                       {pillar.title}
                     </h3>
+
+                    {pillar.status && (
+                      <Badge variant="linen" className="w-fit">
+                        {pillar.status}
+                      </Badge>
+                    )}
 
                     {/* Description — Montserrat, ink-soft, flex-1 to push Explore down */}
                     <p className="flex-1 font-body text-sm leading-relaxed text-ink-soft">

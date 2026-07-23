@@ -68,8 +68,8 @@ export function FinalCTA() {
         {/* Supporting sentence — warm, brand-aligned, no newsletter mention */}
         <FadeIn variant="fadeUp" delay={STEP * 2}>
           <p className="mt-5 font-body text-base leading-relaxed text-ink-soft md:text-lg">
-            Whether you are commissioning a portrait, bringing HABibi into your
-            classroom, or simply want to learn more — we would love to hear
+            Whether you are commissioning a portrait, exploring life coaching
+            support, or simply want to learn more — we would love to hear
             from you.
           </p>
         </FadeIn>

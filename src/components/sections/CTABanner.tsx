@@ -64,7 +64,7 @@ export interface CTABannerProps {
 
 /**
  * Reusable full-width CTA banner used at the bottom of every feature page:
- * Portraits, Education, Workshops, Shop, About (and potentially Book).
+ * Portraits, Life Coaching, Workshops, Shop, About (and potentially Book).
  *
  * Design decisions (THEME_GUIDE):
  *   Background: deep-pine (primary dark) or terracotta (warm accent) — §2
@@ -74,8 +74,8 @@ export interface CTABannerProps {
  *   Padding:    py-20 / lg:py-28 — space-7/8 rhythm                  — §6
  *
  * Reusability pattern: all text and links are props, no hardcoded strings.
- * Education page example:  heading="Ready to Bring HABibi to Your School?"
- * Workshops page example:  heading="Reserve Your Spot"
+ * Life coaching page example:  heading="Ready to Begin Life Coaching?"
+ * Workshops page example:  heading="Ask About Kits"
  * About page example:      heading="Let's Start a Conversation"
  */
 export function CTABanner({

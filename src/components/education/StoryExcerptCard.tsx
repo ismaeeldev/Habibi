@@ -5,7 +5,7 @@ import { motionTokens }   from "@/lib/motion";
 const STEP = motionTokens.staggerChildren;
 
 /**
- * StoryExcerptCard — Feature 3 (FEATURE_SRS §4 §3, HABibi Math & Literacy flavor).
+ * StoryExcerptCard — Feature 3 life coaching excerpt.
  *
  * Decorative interstitial section showing the storytelling spirit of the
  * Math & Literacy programme. The vignette is wholly original creative writing —

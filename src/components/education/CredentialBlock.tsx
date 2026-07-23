@@ -7,14 +7,13 @@ import { motionTokens } from "@/lib/motion";
 const STEP = motionTokens.staggerChildren;
 
 /*
- * Credential pills — FEATURE_SRS §4 credentials:
- * C-AAIS, MA.Inc Ed, 26 years, Ministry of Education compliance
+ * Credential pills — success-focused life coaching framing.
  */
 const PILLS: Array<{ label: string; variant: "sage" | "sand" | "linen" }> = [
-  { label: "C-AAIS", variant: "sage" },
-  { label: "MA.Inc Ed", variant: "sage" },
   { label: "26+ Years Experience", variant: "sand" },
-  { label: "Ministry-Compliant Programs", variant: "linen" },
+  { label: "Success-Focused Coaching", variant: "sage" },
+  { label: "Safeguarded Programs", variant: "linen" },
+  { label: "Family Partnership", variant: "linen" },
 ];
 
 /**
@@ -23,13 +22,11 @@ const PILLS: Array<{ label: string; variant: "sage" | "sand" | "linen" }> = [
  * Two-column layout: image left, credentials text right on desktop;
  * stacked (image above, text below) on mobile.
  *
- * Facts included (verbatim from FEATURE_SRS §4, original phrasing):
- *   - C-AAIS, MA.Inc Ed
- *   - 26 years teaching experience
+ * Facts included:
+ *   - 26+ years supporting children
  *   - South Africa, England, South Korea, Qatar
- *   - Inclusion advocate / certified AAIS
- *   - Collaborates with OTs, speech therapists, psychologists
- *   - Risk assessments, informed consent, Ministry of Education-compliant docs
+ *   - Inclusion and success-focused life coaching
+ *   - Risk assessments, informed consent, safeguarding documentation
  *
  * THEME_GUIDE §2: sage border on image frame, forest/deep-pine text.
  * THEME_GUIDE §3: font-heading for h2, font-body for prose.
@@ -60,7 +57,7 @@ export function CredentialBlock() {
             >
               <Image
                 src="/assets/education/claire-portrait.png"
-                alt="Miss Claire Olivier — inclusion educator and certified Animal Assisted Intervention Specialist"
+                alt="Miss Claire Olivier — life coach and inclusion specialist"
                 width={480}
                 height={600}
                 className="h-auto w-full object-cover object-top"
@@ -88,27 +85,24 @@ export function CredentialBlock() {
             {/* Paragraph 1 — qualifications, experience, countries */}
             <FadeIn variant="fadeUp" delay={STEP * 3}>
               <p className="font-body text-base leading-relaxed text-ink md:text-lg">
-                Claire Olivier holds a Master&rsquo;s in Inclusive Education (MA.Inc Ed) and
-                is a certified Animal Assisted Intervention Specialist (C-AAIS) —
-                credentials earned across a teaching career of more than 26 years,
-                lived out in four countries: South Africa, England, South Korea, and
-                Qatar. Wherever she has worked, her guiding conviction has remained
-                the same: that inclusive education is not a concession to difference
-                but a commitment to every child&rsquo;s fullest potential.
+                Claire Olivier brings more than 26 years of child-centred
+                experience to her life coaching practice, shaped across four
+                countries: South Africa, England, South Korea, and Qatar.
+                Wherever she has worked, her guiding conviction has remained
+                the same: every child deserves support that recognises their
+                strengths and helps them build toward success.
               </p>
             </FadeIn>
 
             {/* Paragraph 2 — collaborative practice, documentation */}
             <FadeIn variant="fadeUp" delay={STEP * 4}>
               <p className="font-body text-base leading-relaxed text-ink-soft md:text-lg">
-                At HABibi, Miss Claire works in close partnership with occupational
-                therapists, speech therapists, and psychologists to weave
-                animal-assisted approaches into each child&rsquo;s broader support
-                journey. Every programme she delivers is underpinned by thorough
-                risk assessments, informed consent documentation, and materials
-                that are fully compliant with Ministry of Education standards —
-                so that schools, families, and allied professionals can engage
-                with complete confidence.
+                At Biolivier for Gifts, Miss Claire works in close partnership
+                with families to shape animal-assisted life coaching around
+                each child&rsquo;s goals, confidence, and progress. Every programme
+                is underpinned by thoughtful safeguarding, risk assessment,
+                informed consent documentation, and clear communication — so
+                families can engage with complete confidence.
               </p>
             </FadeIn>
 

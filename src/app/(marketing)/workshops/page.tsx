@@ -5,14 +5,14 @@ import { WorkshopsSection }   from "@/components/workshops/WorkshopsSection";
 import { CTABanner }          from "@/components/sections/CTABanner";
 
 export const metadata: Metadata = {
-  title: "Workshops for Adults & Teens | HABibi by Claire Olivier",
+  title: "Creative Arts Kits & Free Workshops | Biolivier for Gifts",
   description:
-    "Watercolour and animal portrait workshops that blend creative skill-building " +
-    "with genuine wellbeing — open to all levels, led by Claire Olivier.",
+    "Creative arts kits with free companion workshops that support " +
+    "self-expression, acceptance, and life coaching through art.",
 };
 
 /*
- * Feature 4 — HABibi for Health & Growth / Workshops — /workshops
+ * Feature 4 — Creative Arts Kits & Workshops — /workshops
  * FEATURE_SRS §5 | THEME_GUIDE §2, 3, 5, 7
  *
  * Section order (Prompts 6.1–6.4):
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
  *   ── wave: cream → linen ──
  *   2. WorkshopsSection  — bg-linen, id="workshops" — 2-col workshop cards
  *   ── wave: linen → deep-pine ──
- *   3. CTABanner         — bg-deep-pine — "Reserve Your Spot" → /book
+ *   3. CTABanner         — bg-deep-pine — "Ask About Kits" → /book
  */
 export default function WorkshopsPage() {
   return (
@@ -28,12 +28,12 @@ export default function WorkshopsPage() {
 
       {/* ── 1. Hero ─────────────────────────────────────────────────────── */}
       <PageHero
-        eyebrow="HABIBI FOR HEALTH & GROWTH"
-        title="Workshops for Adults & Teens"
-        subtitle="Create. Connect. Heal."
+        eyebrow="CREATIVE ARTS KITS"
+        title="Free Workshops With Creative Arts Kits"
+        subtitle="Self-expression, acceptance, and life coaching through art."
         subtitleStyle="script"
         backgroundImage="/assets/workshops/hero-workshops.jpg"
-        ctaLabel="Explore Workshops"
+        ctaLabel="Explore Kits & Workshops"
         ctaHref="#workshops"
       />
 
@@ -51,11 +51,11 @@ export default function WorkshopsPage() {
         eyebrow="Limited Spots Available"
         heading="Save Your Seat"
         subtext={
-          "Each workshop is kept intentionally small so every participant " +
-          "gets genuine attention and space to create. When a date calls to " +
-          "you, don't wait — reserve your place and we'll take care of the rest."
+          "Each creative arts kit includes a companion workshop designed to " +
+          "support self-expression, acceptance, and confidence. Choose the kit " +
+          "that speaks to you, and Claire will guide the creative session."
         }
-        buttonLabel="Reserve Your Spot"
+        buttonLabel="Ask About Kits"
         buttonHref="/book"
         variant="pine"
       />

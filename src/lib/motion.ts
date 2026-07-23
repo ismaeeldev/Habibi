@@ -1,7 +1,7 @@
 import type { Variants } from "framer-motion";
 
 /**
- * HABibi motion tokens — THEME_GUIDE.md section 7.
+ * Biolivier for Gifts motion tokens.
  *
  * All animation must feel gentle, organic, and luxury — never bouncy or abrupt.
  *
@@ -15,7 +15,7 @@ import type { Variants } from "framer-motion";
  *   <motion.div variants={motionTokens.fadeUp} initial="initial" animate="animate" />
  */
 
-/** Soft easeOutExpo-like curve — the HABibi standard. */
+/** Soft easeOutExpo-like curve used across the site. */
 const ease: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
 /** Duration presets in seconds. */

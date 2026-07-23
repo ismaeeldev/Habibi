@@ -10,14 +10,14 @@ import { CTABanner }               from "@/components/sections/CTABanner";
 import { DividerCreamToLinen, DividerCreamToPine } from "@/components/ui/SectionDivider";
 
 export const metadata: Metadata = {
-  title: "Pet Portraits With Pride of Place | HABibi by Claire Olivier",
+  title: "Pet Portraits With Pride of Place | Biolivier for Gifts",
   description:
     "Hand-drawn pet portraits in graphite, colour pencil, and mixed media — " +
     "bespoke fine art that gives your animal companion the pride of place they deserve.",
 };
 
 /*
- * Feature 2 — HABibi for Homes / Pet Portraits — /portraits
+ * Feature 2 — Biolivier for Homes / Pet Portraits — /portraits
  * FEATURE_SRS §3 | THEME_GUIDE §2, 3, 5, 6, 7
  *
  * Complete section order:
@@ -41,7 +41,7 @@ export default function PortraitsPage() {
 
       {/* ── 1. Hero ───────────────────────────────────────────────────────── */}
       <PageHero
-        eyebrow="HABibi for Homes"
+        eyebrow="Biolivier for Homes"
         title="Pet Portraits With Pride of Place"
         subtitle="Where every furbaby becomes a treasured piece of art."
         subtitleStyle="script"

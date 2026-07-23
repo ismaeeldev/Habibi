@@ -25,9 +25,9 @@ const STEP = motionTokens.staggerChildren;
  *
  * Voice is deliberately first-person ("I believe…", "My work is guided by…")
  * to feel personal on the About page, as opposed to the third-person tone of
- * CredentialBlock on the Education page. The facts remain consistent:
- * 26 years, South Africa / England / South Korea / Qatar, C-AAIS, MA.Inc Ed,
- * OTs / speech therapists / psychologists, Ministry-compliant.
+ * CredentialBlock on the Life Coaching page. The facts remain consistent:
+ * 26 years, South Africa / England / South Korea / Qatar, safeguarded
+ * life-coaching practice.
  *
  * Pull-quote verbatim from FEATURE_SRS §7.
  *
@@ -75,7 +75,7 @@ export function BioSection() {
               >
                 <Image
                   src="/assets/about/claire-bio.png"
-                  alt="Claire Olivier — artist, educator, and animal therapy specialist"
+                  alt="Claire Olivier — artist, life coach, and animal advocate"
                   fill
                   className="object-cover object-top"
                   sizes="(min-width: 1024px) 30vw, 60vw"
@@ -125,7 +125,7 @@ export function BioSection() {
               >
                 <Image
                   src="/assets/about/claire-cat-collage.jpg"
-                  alt="Claire with cats — a collage from her animal therapy practice"
+                  alt="Claire with cats — a collage from her animal-assisted practice"
                   fill
                   className="object-cover object-center"
                   sizes="(min-width: 1024px) 20vw, 40vw"
@@ -154,7 +154,7 @@ export function BioSection() {
           <div className="flex flex-col gap-6">
 
             <FadeIn variant="fadeUp">
-              <SectionEyebrow showHeart>The Heart Behind HABibi</SectionEyebrow>
+              <SectionEyebrow showHeart>The Heart Behind Biolivier</SectionEyebrow>
             </FadeIn>
 
             <FadeIn variant="fadeUp" delay={STEP}>
@@ -162,7 +162,7 @@ export function BioSection() {
                 id="bio-heading"
                 className="font-heading text-3xl font-medium leading-tight text-deep-pine md:text-4xl"
               >
-                I believe in the healing power of connection.
+                I believe in the restorative power of connection.
               </h2>
             </FadeIn>
 
@@ -171,34 +171,32 @@ export function BioSection() {
               <p className="font-body text-base leading-relaxed text-ink md:text-lg">
                 I came to animal-assisted practice not through a textbook, but through
                 twenty-six years of sitting with children who were searching for their
-                footing in a world that wasn&rsquo;t always designed for them. Teaching across
-                South Africa, England, South Korea, and Qatar, I witnessed something
-                profound again and again: the most transformative moments in any classroom
-                rarely come from instruction alone — they come from genuine, felt connection.
+                footing in a world that wasn&rsquo;t always designed for them. Across South
+                Africa, England, South Korea, and Qatar, I witnessed something profound
+                again and again: the most transformative moments rarely come from
+                instruction alone — they come from genuine, felt connection.
               </p>
             </FadeIn>
 
             {/* Paragraph 2 — credentials given meaning */}
             <FadeIn variant="fadeUp" delay={STEP * 3}>
               <p className="font-body text-base leading-relaxed text-ink-soft md:text-lg">
-                My formal qualifications — a Master&rsquo;s in Inclusive Education (MA.Inc Ed)
-                and certification as an Animal Assisted Intervention Specialist (C-AAIS) —
-                gave me the framework to understand what I had long been witnessing
-                intuitively: that the human-animal bond is deeply therapeutic, measurably
-                positive, and uniquely accessible to children whose needs fall outside
-                the mainstream.
+                My formal background in inclusion gave me the framework to
+                understand what I had long been witnessing intuitively: that the
+                human-animal bond can create calm, trust, and confidence in a
+                way that feels uniquely accessible to children whose needs fall
+                outside the mainstream.
               </p>
             </FadeIn>
 
             {/* Paragraph 3 — practice today */}
             <FadeIn variant="fadeUp" delay={STEP * 4}>
               <p className="font-body text-base leading-relaxed text-ink-soft md:text-lg">
-                Today, I weave animal therapy, art, and inclusive education into
-                programmes designed in close partnership with occupational therapists,
-                speech therapists, and psychologists who know each child best. Every
-                programme is evidence-based, fully risk-assessed, and Ministry of
-                Education-compliant — because I believe every family deserves both
-                the wonder and the rigour.
+                Today, I weave animal connection, art, and life coaching into
+                programmes shaped around each child&rsquo;s confidence, goals, and
+                progress. Every programme is thoughtfully planned, fully
+                risk-assessed, and carefully safeguarded — because I believe
+                every family deserves both the wonder and the rigour.
               </p>
             </FadeIn>
 
@@ -214,7 +212,7 @@ export function BioSection() {
                 >
                   Every soul deserves to be seen.
                   <br />
-                  Every connection has the power to heal.
+                  Every connection can support growth.
                 </p>
                 <cite className="mt-2 block font-body text-xs not-italic tracking-[0.14em] text-ink-soft/70 uppercase">
                   — Claire Olivier

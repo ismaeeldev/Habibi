@@ -32,7 +32,7 @@ export interface LeadEmailData {
 
 const PURPOSE_LABELS: Record<string, string> = {
   'portrait-inquiry':      'Portrait Inquiry',
-  'school-program':        'School Program',
+  'school-program':        'Life Coaching',
   'workshop-reservation':  'Workshop Reservation',
   'general-question':      'General Question',
 };
@@ -103,7 +103,7 @@ export async function sendLeadNotificationToAdmin(lead: LeadEmailData): Promise<
 
     <!-- Header -->
     <div style="background:#334B3A;padding:28px 32px;">
-      <p style="margin:0;color:#8D9C7A;font-family:Montserrat,sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;">HABibi by Claire Olivier</p>
+      <p style="margin:0;color:#8D9C7A;font-family:Montserrat,sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;">Biolivier for Gifts</p>
       <h1 style="margin:8px 0 0;color:#F7F3EC;font-size:22px;font-weight:500;">New Booking Enquiry</h1>
     </div>
 
@@ -152,7 +152,7 @@ export async function sendLeadNotificationToAdmin(lead: LeadEmailData): Promise<
     subject:     `New Enquiry: ${purposeLabel} — ${lead.name}`,
     html,
     text: [
-      `New Booking Enquiry — HABibi`,
+      `New Booking Enquiry — Biolivier for Gifts`,
       `Lead #${lead.id}`,
       ``,
       `Name:    ${lead.name}`,
@@ -174,7 +174,7 @@ export async function sendLeadNotificationToAdmin(lead: LeadEmailData): Promise<
 
 /**
  * Sends a warm, on-brand confirmation to the visitor who submitted the form.
- * Tone: personal, reassuring — matches HABibi brand voice (THEME_GUIDE §9).
+ * Tone: personal, reassuring — matches the Biolivier for Gifts brand voice.
  */
 export async function sendConfirmationToClient(lead: LeadEmailData): Promise<void> {
   if (!isEmailConfigured()) {
@@ -187,7 +187,7 @@ export async function sendConfirmationToClient(lead: LeadEmailData): Promise<voi
 
   const purposeContext: Record<string, string> = {
     'portrait-inquiry':     'a portrait of your beloved companion',
-    'school-program':       'an inclusive education programme for your school',
+    'school-program':       'a life coaching enquiry',
     'workshop-reservation': 'a workshop reservation',
     'general-question':     'a general question',
   };
@@ -202,7 +202,7 @@ export async function sendConfirmationToClient(lead: LeadEmailData): Promise<voi
 
     <!-- Header -->
     <div style="background:#334B3A;padding:28px 32px;">
-      <p style="margin:0;color:#8D9C7A;font-family:Montserrat,sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;">HABibi by Claire Olivier</p>
+      <p style="margin:0;color:#8D9C7A;font-family:Montserrat,sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;">Biolivier for Gifts</p>
       <h1 style="margin:8px 0 0;color:#F7F3EC;font-size:24px;font-weight:500;">Thank you, ${firstName}</h1>
     </div>
 
@@ -214,7 +214,7 @@ export async function sendConfirmationToClient(lead: LeadEmailData): Promise<voi
       </p>
 
       <p style="margin:0 0 20px;font-size:16px;line-height:1.7;color:#2B2B26;">
-        Claire or a member of her team will be in touch within <strong>1–2 business days</strong> to follow up personally. In the meantime, feel free to browse the HABibi website for more information about our programmes, workshops, and portfolio.
+        Claire or a member of her team will be in touch within <strong>1–2 business days</strong> to follow up personally. In the meantime, feel free to browse the Biolivier for Gifts website for more information about life coaching, workshops, and portfolio work.
       </p>
 
       <!-- Gold hairline -->
@@ -232,7 +232,7 @@ export async function sendConfirmationToClient(lead: LeadEmailData): Promise<voi
     <!-- Footer -->
     <div style="padding:16px 32px;background:#E7DCC8;">
       <p style="margin:0;font-family:Montserrat,sans-serif;font-size:11px;color:#5C5C54;line-height:1.6;">
-        You're receiving this because you submitted an enquiry via habibi.com.<br>
+        You're receiving this because you submitted an enquiry via Biolivier for Gifts.<br>
         Purpose recorded: <strong>${purposeLabel}</strong>
       </p>
     </div>
@@ -244,7 +244,7 @@ export async function sendConfirmationToClient(lead: LeadEmailData): Promise<voi
   await createTransporter().sendMail({
     from:    process.env.EMAIL_FROM,
     to:      `${lead.name} <${lead.email}>`,
-    subject: `We've received your enquiry — HABibi by Claire Olivier`,
+    subject: `We've received your enquiry — Biolivier for Gifts`,
     html,
     text: [
       `Thank you, ${firstName}!`,

@@ -6,7 +6,7 @@ import { motionTokens }   from "@/lib/motion";
 const STEP = motionTokens.staggerChildren;
 
 /*
- * Workshop data — FEATURE_SRS §5.
+ * Creative arts kit workshop data — FEATURE_SRS §5.
  *
  * Descriptions are original paraphrases; no verbatim copying from source.
  * Use plain Unicode apostrophes (') in JS strings — HTML entities are not
@@ -17,46 +17,37 @@ const STEP = motionTokens.staggerChildren;
  */
 const WORKSHOPS = [
   {
-    title: "Seeds of Change Watercolour Workshop",
+    title: "Seeds of Change Creative Arts Kit",
     image: "/assets/workshops/workshop-watercolour.png",
     imageAlt:
-      "Hands painting a geometric botanical design in watercolour and ink on textured paper",
+      "A child colouring a quail artwork during a creative arts session",
     description:
-      "Seeds of Change is an open invitation to pick up a brush and discover " +
-      "what happens when you stop trying to control every mark. Working through " +
-      "geometric botanical designs in watercolour and ink, you’ll explore " +
-      "wet-on-wet and wet-on-dry techniques — watching colour spread and settle " +
-      "in quietly surprising ways. No prior experience needed; the workshop is " +
-      "designed so that every participant leaves with something genuinely beautiful. " +
-      "For those who wish to go a little deeper, an optional breathing and " +
-      "reflection element offers a gentle pause to practise releasing what lies " +
-      "beyond our control — and finding steadiness in what does not.",
+      "Seeds of Change pairs a creative arts kit with a free companion workshop. " +
+      "Working through geometric botanical designs in watercolour and ink, " +
+      "participants explore self-expression, acceptance, and gentle life-coaching " +
+      "prompts while making something personal and beautiful.",
     included: [
       "All art materials provided",
       "Light refreshments included",
-      "Reflection journals available for purchase",
+      "Free companion workshop with kit purchase",
+      "Life-coaching prompts for self-expression",
       "Additional art supplies available to take home",
     ],
   },
   {
-    title: "Animal Portraits Workshop",
+    title: "Animal Portraits Creative Arts Kit",
     image: "/assets/workshops/workshop-animalportrait-1.png",
     imageAlt:
-      "A student working on a detailed pencil portrait of an animal in a warm workshop setting",
+      "A child holding a quail in a classroom artwork scene",
     description:
-      "This workshop starts from a simple truth: you don’t need to be " +
-      "“artistic” to make something honest and real. You’ll build the " +
-      "observational skills that sit at the heart of portrait work — learning " +
-      "to see in values and contrasts, and to use colour purposefully to capture " +
-      "the texture of fur, feathers, or the particular glint in an animal’s " +
-      "eye. The pace is unhurried and the atmosphere genuinely supportive, designed " +
-      "for first-timers just as much as for those who’ve tried before and felt " +
-      "stuck. You’ll leave with a portrait you’re proud of and the " +
-      "confidence to keep going.",
+      "This kit starts from a simple truth: you do not need to be artistic to " +
+      "make something honest and real. The free companion workshop guides " +
+      "participants through observation, colour, and personal expression while " +
+      "building confidence in a calm, supportive way.",
     included: [
-      "Art supplies & light refreshments provided",
-      "Optional portrait kits available for purchase",
-      "Take-home merchandise packs available",
+      "Creative portrait kit included",
+      "Free companion workshop with kit purchase",
+      "Confidence-building life-coaching prompts",
     ],
   },
 ] as const;
@@ -64,7 +55,7 @@ const WORKSHOPS = [
 /**
  * WorkshopsSection — Feature 4 (FEATURE_SRS §5).
  *
- * id="workshops" is the scroll target for the PageHero CTA "Explore Workshops".
+ * id="workshops" is the scroll target for the PageHero CTA.
  *
  * Grid: 2-col desktop (md:grid-cols-2), 1-col mobile — THEME_GUIDE §8.
  * Cards use layout="vertical" so the image sits on top within each 50%-wide
@@ -86,7 +77,7 @@ export function WorkshopsSection() {
         <div className="mb-14 text-center">
 
           <FadeIn variant="fadeUp">
-            <SectionEyebrow showHeart>Our Workshops</SectionEyebrow>
+            <SectionEyebrow showHeart>Kits & Workshops</SectionEyebrow>
           </FadeIn>
 
           <FadeIn variant="fadeUp" delay={STEP}>
@@ -94,15 +85,15 @@ export function WorkshopsSection() {
               id="workshops-heading"
               className="mt-3 font-heading text-3xl font-medium text-deep-pine md:text-4xl"
             >
-              Make Something. Feel Something.
+              Create With Support
             </h2>
           </FadeIn>
 
           <FadeIn variant="fadeUp" delay={STEP * 2}>
             <p className="mx-auto mt-4 max-w-xl font-body text-base leading-relaxed text-ink-soft">
-              Each HABibi workshop is designed to be genuinely accessible — a space
-              where creative skill-building and personal wellbeing sit comfortably
-              side by side.
+              Each Biolivier creative arts kit comes with a free workshop
+              designed to support self-expression, acceptance, and confidence
+              through life coaching.
             </p>
           </FadeIn>
 

@@ -116,7 +116,7 @@ export function PortfolioManager({ initialItems }: PortfolioManagerProps) {
         setItems((prev) => [created, ...prev]);
       }
       setIsOpen(false);
-    } catch (err) {
+    } catch {
       setError("An error occurred. Please verify your fields and try again.");
     } finally {
       setIsLoading(false);
@@ -136,7 +136,7 @@ export function PortfolioManager({ initialItems }: PortfolioManagerProps) {
       if (!res.ok) throw new Error("Failed to delete portfolio item");
 
       setItems((prev) => prev.filter((item) => item.id !== itemId));
-    } catch (err) {
+    } catch {
       alert("Failed to delete item. Please try again.");
     }
   };
@@ -149,7 +149,7 @@ export function PortfolioManager({ initialItems }: PortfolioManagerProps) {
             Case Study List
           </h2>
           <p className="font-body text-xs text-ink-soft">
-            Manage Claire's showcased artwork and portrait stories.
+            Manage Claire&rsquo;s showcased artwork and portrait stories.
           </p>
         </div>
         <BrandButton
@@ -244,7 +244,7 @@ export function PortfolioManager({ initialItems }: PortfolioManagerProps) {
               {editingItem ? "Edit Case Study" : "Add Case Study"}
             </DialogTitle>
             <DialogDescription className="font-body text-xs text-ink-soft uppercase tracking-wider mt-0.5">
-              Fill in case study details for Claire's pet portraits.
+              Fill in case study details for Claire&rsquo;s pet portraits.
             </DialogDescription>
           </DialogHeader>
 
@@ -264,7 +264,7 @@ export function PortfolioManager({ initialItems }: PortfolioManagerProps) {
                 id="item-title"
                 type="text"
                 required
-                placeholder="e.g., Henry — Therapy Dog Portrait"
+                placeholder="e.g., Henry — Companion Dog Portrait"
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 className="w-full px-3 py-2 border border-border-soft rounded-md bg-white text-ink text-sm placeholder:text-ink-soft/40 focus:outline-none focus:ring-2 focus:ring-sage focus:border-sage transition-all"

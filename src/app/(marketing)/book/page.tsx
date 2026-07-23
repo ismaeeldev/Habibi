@@ -3,11 +3,11 @@ import { PageHero }     from "@/components/layout/PageHero";
 import { BookingForm }  from "@/components/booking/BookingForm";
 
 export const metadata: Metadata = {
-  title: "Book a Consultation | HABibi by Claire Olivier",
+  title: "Book a Consultation | Biolivier for Gifts",
   description:
-    "Reach out to book a school programme, portrait session, workshop, or " +
-    "general consultation with Claire Olivier — animal therapy specialist, " +
-    "educator, and artist based in Doha, Qatar.",
+    "Reach out to book life coaching, a portrait session, workshop, or " +
+    "general consultation with Claire Olivier — life coach, animal advocate, " +
+    "and artist based in Doha, Qatar.",
 };
 
 /*

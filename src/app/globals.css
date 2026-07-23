@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * HABibi Brand Design Tokens — Tailwind v4 equivalent of tailwind.config.ts theme.extend
+ * Biolivier for Gifts brand design tokens — Tailwind v4 equivalent of tailwind.config.ts theme.extend
  *
  * In Tailwind v4 there is no tailwind.config.ts. The @theme block below is the
  * direct replacement for theme.extend.colors / theme.extend.borderRadius.
@@ -59,7 +59,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  /* HABibi brand fonts — CSS vars set by next/font on <html>, referenced here
+  /* Biolivier brand fonts — CSS vars set by next/font on <html>, referenced here
      so Tailwind generates font-heading / font-body / font-script utilities.
      Fallback stacks are embedded by next/font automatically (font-display:swap). */
   --font-sans:    var(--font-montserrat);  /* shadcn components inherit Montserrat */

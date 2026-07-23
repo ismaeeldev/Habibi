@@ -144,7 +144,7 @@ export default function CheckoutPage() {
         {/* Page heading */}
         <div className="mb-10">
           <p className="mb-1 font-body text-xs font-semibold uppercase tracking-[0.18em] text-sage">
-            HABibi Shop
+            Biolivier for Gifts Shop
           </p>
           <h1 className="font-heading text-3xl font-medium text-deep-pine md:text-4xl">
             Checkout
@@ -444,7 +444,7 @@ export default function CheckoutPage() {
                     href="/"
                     className="inline-flex items-center rounded-pill px-7 py-3 font-body text-sm font-semibold tracking-wide text-deep-pine transition-colors hover:bg-linen select-none"
                   >
-                    Back to HABibi
+                    Back to Biolivier
                   </Link>
                 </div>
 

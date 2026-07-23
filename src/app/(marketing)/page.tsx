@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/SectionDivider";
 
 /**
- * HABibi Landing Page — Feature 1 (FEATURE_SRS §2).
+ * Biolivier for Gifts landing page — Feature 1 (FEATURE_SRS §2).
  *
  * Background rhythm (THEME_GUIDE §6 alternation):
  *   1. PageHero         — cream (image overlay)
@@ -30,8 +30,8 @@ export default function HomePage() {
     <>
       <PageHero
         eyebrow="ART · ANIMALS · WELL-BEING"
-        title="Welcome to HABibi"
-        subtitle="Where art and animals bring healing."
+        title="Biolivier for Gifts"
+        subtitle="The gifts of nature, made personal."
         subtitleStyle="script"
         backgroundImage="/assets/home/hero_new.png"
         ctaLabel="Book a Consultation"

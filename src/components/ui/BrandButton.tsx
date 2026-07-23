@@ -28,7 +28,7 @@ export interface BrandButtonProps
 }
 
 /**
- * HABibi primary CTA button.
+ * Biolivier primary CTA button.
  *
  * Shape:  radius-pill (fully rounded)          — THEME_GUIDE section 6
  * Font:   font-body, weight 600                — THEME_GUIDE section 3

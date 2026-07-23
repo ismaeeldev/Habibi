@@ -54,7 +54,7 @@ export interface PageHeroProps {
 
 /**
  * Full-bleed hero banner used by every inner marketing page
- * (Portraits, Education, Workshops, Shop, About).
+ * (Portraits, Life Coaching, Workshops, Shop, About).
  *
  * Visual decisions:
  * - Background: next/image fill + object-cover object-top     — THEME_GUIDE §5

@@ -6,11 +6,11 @@ import { SectionDivider } from "@/components/ui/SectionDivider";
 import { CTABanner } from "@/components/sections/CTABanner";
 
 export const metadata: Metadata = {
-  title: "Meet Claire Olivier | About | HABibi",
+  title: "Meet Claire Olivier | About | Biolivier for Gifts",
   description:
-    "Animal therapy specialist, inclusive educator, and artist Claire Olivier " +
-    "shares the story and values behind HABibi — where art, animals, and " +
-    "well-being create connection and healing in Qatar.",
+    "Life coach, animal advocate, and artist Claire Olivier " +
+    "shares the story and values behind Biolivier for Gifts — where art, animals, and " +
+    "well-being create connection and growth in Qatar.",
 };
 
 /*
@@ -34,7 +34,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="ABOUT"
         title="Meet Claire Olivier"
-        subtitle="Artist. Educator. Animal Advocate."
+        subtitle="Artist. Life Coach. Animal Advocate."
         subtitleStyle="script"
         backgroundImage="/assets/about/claire-bio.png"
       />
@@ -68,12 +68,12 @@ export default function AboutPage() {
       {/*
        * Reused CTABanner from Group 4. variant="pine" → bg-deep-pine,
        * cream text, cream pill button. Subtext covers all three visitor
-       * types (schools, families, general enquiries).
+       * types (life coaching, families, general enquiries).
        */}
       <CTABanner
         eyebrow="Work With Claire"
         heading="Let's Create Something Meaningful Together"
-        subtext="Whether you're a school exploring inclusive programmes, a family seeking support, or simply curious about the work — Claire would love to hear from you."
+        subtext="Whether you're exploring life coaching, a family seeking support, or simply curious about the work — Claire would love to hear from you."
         buttonLabel="Get in Touch"
         buttonHref="/book"
         variant="pine"

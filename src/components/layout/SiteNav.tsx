@@ -17,7 +17,7 @@ import { useCart } from "@/hooks/useCart";
 const LEFT_LINKS = [
   { label: "Home", href: "/" },
   { label: "Portraits", href: "/portraits" },
-  { label: "Education", href: "/education" },
+  { label: "Life Coaching", href: "/education" },
 ];
 
 const RIGHT_LINKS = [
@@ -75,7 +75,7 @@ function NavLinkItem({ href, label, active }: { href: string; label: string; act
 
 /**
  * Desktop layout:
- *   [Home · Portraits · Education]   [⊙ logo]   [Workshops · Shop · About | Book →]
+ *   [Home · Portraits · Life Coaching]   [⊙ logo]   [Workshops · Shop · About | Book →]
  *
  * The circular logo sits centred in the nav bar.
  * PROTRUDE (10 px) of the circle hangs below the nav edge.
@@ -98,13 +98,8 @@ export function SiteNav() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => { setMobileOpen(false); setCartOpen(false); }, [pathname]);
-
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
-
-  /* Nav bg colour (same value used for the logo ring + bg-extension rect) */
-  const NAV_BG = "rgb(247,243,236)"; /* --color-cream */
 
   return (
     <>
@@ -192,10 +187,10 @@ export function SiteNav() {
 
         {/* ── Mobile / tablet (below lg) ──────────────────────────────────── */}
         <div className="relative mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:hidden">
-          <Link href="/" aria-label="HABibi — home">
+          <Link href="/" aria-label="Biolivier for Gifts - home">
             <Image
               src="/assets/logo/habibi_logo.png"
-              alt="HABibi by Claire Olivier"
+              alt="Biolivier for Gifts"
               width={120}
               height={40}
               className="h-10 w-auto object-contain"
@@ -249,7 +244,7 @@ export function SiteNav() {
          */}
         <MotionLink
           href="/"
-          aria-label="HABibi — home"
+          aria-label="Biolivier for Gifts - home"
           className="absolute left-1/2 hidden -translate-x-1/2 items-center justify-center lg:flex"
           style={{
             width: OUTER * 2,   /* 72px */

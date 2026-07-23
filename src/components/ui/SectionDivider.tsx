@@ -34,7 +34,7 @@ const COLORS: Record<ColorName, string> = {
 /*
  * Each path is 1440 × 80, filling from y=0 to a wave then down to y=80.
  * The wave crest/trough positions are intentionally asymmetric for an
- * organic, hand-crafted feel appropriate to the HABibi brand.
+ * organic, hand-crafted feel appropriate to the Biolivier for Gifts brand.
  */
 const WAVE_PATHS: string[] = [
   /* gentle rolling — used between close tones */
@@ -46,9 +46,6 @@ const WAVE_PATHS: string[] = [
   /* asymmetric curl — variety for linen→deep-pine */
   "M0,64 C180,80 360,0 720,48 C1080,80 1260,24 1440,56 L1440,0 L0,0 Z",
 ];
-
-let _idx = 0;
-const getNextPath = () => WAVE_PATHS[_idx++ % WAVE_PATHS.length];
 
 /*
  * Each divider instance gets a deterministic path so SSR and client match.

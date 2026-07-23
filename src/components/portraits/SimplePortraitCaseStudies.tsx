@@ -7,8 +7,8 @@ import { motionTokens } from "@/lib/motion";
 /*
  * Stories are entirely original paraphrases — no sentence appears verbatim
  * from the source document. Each preserves the meaning described in FEATURE_SRS
- * (dog / Doha–Australia / therapy / two pets / drafting film / pan pastel)
- * while rewriting in HABibi's warm, first-person-adjacent editorial voice.
+ * (dog / Doha-Australia / animal connection / two pets / drafting film / pan pastel)
+ * while rewriting in Biolivier's warm, first-person-adjacent editorial voice.
  *
  * Image paths use .png — the actual files in /public/assets/portraits/ are
  * .png, not .jpg as the brief specifies. Corrected here to match real assets.
@@ -27,12 +27,12 @@ const CASE_STUDIES = [
   },
   {
     imageSrc: "/assets/portraits/case-grisette.png",
-    imageAlt: "A4 graphite portrait of Grisette, Claire's therapy animal",
+    imageAlt: "A4 graphite portrait of Grisette, Claire's companion animal",
     name: "Grisette",
     badge: "A4 · Graphite Pencil",
     story:
       "Grisette is Claire's own animal — a quiet, steadfast presence who sat " +
-      "close through the most difficult season of her health journey. This " +
+      "close through a difficult personal season. This " +
       "graphite portrait is both a personal tribute and a reminder of " +
       "everything an animal can give when human words aren't quite enough.",
   },

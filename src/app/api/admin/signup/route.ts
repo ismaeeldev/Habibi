@@ -3,6 +3,10 @@ import { db } from "@/db";
 import { adminUsers } from "@/db/schema";
 import bcrypt from "bcryptjs";
 
+function getErrorMessage(error: unknown, fallback: string) {
+  return error instanceof Error ? error.message : fallback;
+}
+
 export async function POST(request: Request) {
   try {
     const { email, password } = await request.json();
@@ -37,10 +41,10 @@ export async function POST(request: Request) {
         email: newAdmin.email,
       },
     });
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("Signup failed:", error);
     return NextResponse.json(
-      { error: error.message || "Failed to create admin." },
+      { error: getErrorMessage(error, "Failed to create admin.") },
       { status: 500 }
     );
   }

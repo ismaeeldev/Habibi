@@ -35,7 +35,7 @@ const MERCH_TYPES = [
  *
  * Stories: entirely original paraphrases — no sentence appears verbatim from
  * the source document. Each preserves the key facts from FEATURE_SRS §3 §3
- * (medium, merchandise items, subject context) rewritten in HABibi brand voice.
+ * (medium, merchandise items, subject context) rewritten in Biolivier brand voice.
  */
 const CASE_STUDIES = [
   {

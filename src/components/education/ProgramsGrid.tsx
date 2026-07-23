@@ -18,46 +18,45 @@ const STEP = motionTokens.staggerChildren;
  */
 const PROGRAMS = [
   {
-    title: "HABibi Math & Literacy",
+    title: "Confidence & Communication",
     image: "/assets/education/program-math.png",
-    imageAlt: "Children engaging in animal-based maths activities with therapy quails",
+    imageAlt: "Children building confidence through animal-assisted activities with gentle quails",
     description:
-      "Numbers and words come alive when animals are part of the story. " +
-      "From weighing and feeding scenarios to reading narratives built around " +
-      "real quail behaviour, this programme makes mathematics and literacy " +
-      "feel purposeful, joyful, and entirely within reach.",
+      "Words, choices, and small brave steps feel easier when animals are part " +
+      "of the moment. Gentle quail-led activities help children practise " +
+      "communication, confidence, and focus in a calm, supportive way.",
     requestNote: "manual" as const,
   },
   {
-    title: "HABibi Reading & Writing",
+    title: "Calm Expression",
     image: "/assets/education/program-reading.jpg",
-    imageAlt: "A child reading in a calm, animal-friendly learning environment",
+    imageAlt: "A child relaxing in a calm, animal-friendly life coaching environment",
     description:
-      "A gentle, animal-centred literacy programme that builds confidence " +
-      "in reading and writing at each child's own pace — celebrating every " +
+      "A gentle, animal-centred session pathway that builds confidence " +
+      "in self-expression at each child's own pace — celebrating every " +
       "small breakthrough as the meaningful achievement it is.",
     requestNote: "leaflet" as const,
   },
   {
-    title: "HABibi Art & Crafts",
+    title: "Creative Nature Projects",
     image: "/assets/education/program-art-1.png",
-    imageAlt: "Student art project featuring leaf art and nature-inspired animal illustrations",
+    imageAlt: "Young person's art project featuring leaf art and nature-inspired animal illustrations",
     description:
-      "Therapeutic colouring, leaf-art, and nature-inspired projects that " +
+      "Creative colouring, leaf-art, and nature-inspired projects that " +
       "strengthen fine motor skills and observational thinking while " +
-      "cultivating a genuine connection with the natural world. Students " +
-      "have used this work to contribute to sustainability initiatives — " +
-      "creating pieces that carry meaning far beyond the classroom.",
+      "cultivating a genuine connection with the natural world. Young people " +
+      "can use this work to contribute to sustainability initiatives — " +
+      "creating pieces that carry meaning beyond the session.",
     requestNote: undefined,
   },
   {
-    title: "HABibi Moving Up",
+    title: "Moving Up With Confidence",
     image: "/assets/education/program-movingup.jpg",
-    imageAlt: "A student building an organisation system as part of the Moving Up transition programme",
+    imageAlt: "A young person building an organisation system as part of the Moving Up coaching pathway",
     description:
-      "Changing schools or moving between year groups can feel overwhelming. " +
-      "This programme equips students with personalised organisation systems, " +
-      "emotional check-in tools, and a practical 'tell the teacher' toolkit " +
+      "Change, transition, or new routines can feel overwhelming. " +
+      "This coaching pathway equips young people with personalised organisation systems, " +
+      "emotional check-in tools, and a practical 'tell a trusted adult' toolkit " +
       "— building the self-management and emotional resilience they need to " +
       "step forward with confidence.",
     requestNote: undefined,
@@ -67,7 +66,7 @@ const PROGRAMS = [
 /**
  * ProgramsGrid — Feature 3 (FEATURE_SRS §4 §3).
  *
- * id="programs" is the scroll target for the PageHero CTA "Meet the Programs".
+ * id="programs" is the scroll target for the PageHero CTA.
  *
  * Grid: 2-col desktop (md:grid-cols-2), 1-col mobile.
  * Cards stagger-animate into view per THEME_GUIDE §7.
@@ -89,7 +88,7 @@ export function ProgramsGrid() {
         <div className="mb-14 text-center">
 
           <FadeIn variant="fadeUp">
-            <SectionEyebrow showHeart>Our Programs</SectionEyebrow>
+            <SectionEyebrow showHeart>Life Coaching</SectionEyebrow>
           </FadeIn>
 
           <FadeIn variant="fadeUp" delay={STEP}>
@@ -97,15 +96,16 @@ export function ProgramsGrid() {
               id="programs-heading"
               className="mt-3 font-heading text-3xl font-medium text-deep-pine md:text-4xl"
             >
-              Programs Designed Around Connection
+              Sessions Designed Around Connection
             </h2>
           </FadeIn>
 
           <FadeIn variant="fadeUp" delay={STEP * 2}>
             <p className="mx-auto mt-4 max-w-xl font-body text-base leading-relaxed text-ink-soft">
-              Each HABibi programme begins not with a syllabus, but with a child —
+              Each Biolivier for Gifts life coaching pathway begins with a young person —
               their strengths, their world, and the animal connection that opens
-              the door to learning.
+              the door to confidence. Miss Claire works with schools and families
+              to set goals and measure progress.
             </p>
           </FadeIn>
 

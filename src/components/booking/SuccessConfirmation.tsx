@@ -17,7 +17,7 @@ import { motionTokens } from "@/lib/motion";
 
 const PURPOSE_CONTEXT: Record<string, string> = {
   "portrait-inquiry":     "your portrait commission",
-  "school-program":       "your school programme enquiry",
+  "school-program":       "your life coaching enquiry",
   "workshop-reservation": "your workshop reservation",
   "general-question":     "your question",
 };
@@ -114,7 +114,7 @@ export function SuccessConfirmation({ name, purpose }: SuccessConfirmationProps)
         transition={{ delay: 0.9, duration: motionTokens.duration.base }}
         className="font-body text-sm text-ink-soft"
       >
-        In the meantime, feel free to explore what HABibi has to offer.
+        In the meantime, feel free to explore what Biolivier for Gifts has to offer.
       </motion.p>
 
       {/* ── Return to Homepage CTA ─────────────────────────────────────── */}

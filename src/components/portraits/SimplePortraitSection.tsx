@@ -11,7 +11,7 @@ import { motionTokens } from "@/lib/motion";
 const TIERS = [
   {
     name: "A4 Graphite Sketch",
-    price: "QAR 750",
+    price: "QAR 2000",
     priceLabel: "Starting from",
     description:
       "A refined pencil portrait that renders your pet's character in subtle " +
@@ -25,7 +25,7 @@ const TIERS = [
   },
   {
     name: "A4 Colour",
-    price: "QAR 1,000",
+    price: "QAR 3000",
     priceLabel: "Starting from",
     description:
       "Rich colour pencil with a complementary background — your pet brought " +
@@ -62,8 +62,8 @@ const STEP = motionTokens.staggerChildren;
  * id="packages" is the scroll target for the PageHero CTA "See the Packages".
  *
  * Prices are verbatim from FEATURE_SRS §3:
- *   QAR 750  — A4 graphite
- *   QAR 1,000 — A4 colour
+ *   QAR 2000  — A4 graphite
+ *   QAR 3000 — A4 colour
  *   A3 — quote on request
  *   Additional animals — quoted separately
  *
@@ -128,6 +128,12 @@ export function SimplePortraitSection() {
             </FadeIn>
           ))}
         </div>
+
+        <FadeIn variant="fadeUp" delay={STEP * 3.5}>
+          <p className="mx-auto mt-8 max-w-lg text-center font-body text-sm leading-relaxed text-ink-soft">
+            Payment plans are available upon request.
+          </p>
+        </FadeIn>
 
         {/* ── Archival materials note ──────────────────────────────────── */}
         {/*

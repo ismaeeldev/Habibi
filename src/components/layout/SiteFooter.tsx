@@ -13,7 +13,7 @@ import { SectionEyebrow } from "@/components/ui/SectionEyebrow";
 const NAV_LINKS = [
   { label: "Home",      href: "/" },
   { label: "Portraits", href: "/portraits" },
-  { label: "Education", href: "/education" },
+  { label: "Life Coaching", href: "/education" },
   { label: "Workshops", href: "/workshops" },
   { label: "Shop",      href: "/shop" },
   { label: "About",     href: "/about" },
@@ -36,7 +36,7 @@ const GOLD_HAIRLINE = "#C9A35A";
 /* ── Component ─────────────────────────────────────────────────────────── */
 
 /**
- * HABibi site footer.
+ * Biolivier for Gifts site footer.
  *
  * Background:  deep-pine (#334B3A)            — THEME_GUIDE section 2
  * Text:        cream / cream/70 for muted     — THEME_GUIDE section 2
@@ -68,10 +68,10 @@ export function SiteFooter() {
 
           {/* Col 1 — Logo + Allura tagline */}
           <div className="flex flex-col gap-5">
-            <Link href="/" aria-label="HABibi by Claire Olivier — back to home">
+            <Link href="/" aria-label="Biolivier for Gifts - back to home">
               <Image
                 src="/assets/logo/habibi_logo.png"
-                alt="HABibi by Claire Olivier"
+                alt="Biolivier for Gifts"
                 width={140}
                 height={140}
                 className="object-contain"
@@ -87,7 +87,7 @@ export function SiteFooter() {
               className="font-script leading-relaxed text-cream/80"
               style={{ fontSize: "1.3rem" }}
             >
-              Where Art, Animals and Well-being Create Connection and Healing.
+              Where Art, Animals and Well-being Create Connection.
             </p>
           </div>
 

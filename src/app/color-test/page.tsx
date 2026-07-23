@@ -34,7 +34,7 @@ export default function ColorTestPage() {
   return (
     <div style={{ backgroundColor: "#F7F3EC", minHeight: "100vh", padding: "48px 32px", fontFamily: "sans-serif" }}>
       <h1 style={{ color: "#334B3A", fontSize: "2rem", fontWeight: 600, marginBottom: "8px" }}>
-        HABibi Color Token Test
+        Biolivier Color Token Test
       </h1>
       <p style={{ color: "#5C5C54", marginBottom: "48px", fontSize: "0.875rem" }}>
         14 tokens from THEME_GUIDE.md — verify no blues or purples appear.
@@ -129,8 +129,8 @@ export default function ColorTestPage() {
           <div style={{ padding: "20px 24px", backgroundColor: "#F7F3EC", borderRadius: "12px", border: "1px solid #E2D9C8" }}>
             <p className="eyebrow" style={{ marginBottom: "8px" }}>FINE ART &amp; CREATIVITY</p>
             <p className="eyebrow" style={{ marginBottom: "8px" }}>ANIMAL CONNECTION</p>
-            <p className="eyebrow" style={{ marginBottom: "8px" }}>WELL-BEING &amp; HEALING</p>
-            <p className="eyebrow">EDUCATION &amp; GROWTH</p>
+            <p className="eyebrow" style={{ marginBottom: "8px" }}>WELL-BEING &amp; GROWTH</p>
+            <p className="eyebrow">LIFE COACHING &amp; GROWTH</p>
           </div>
         </div>
       </div>
@@ -184,10 +184,10 @@ export default function ColorTestPage() {
             font-heading — Cormorant Garamond — weights 400 / 500 / 600
           </p>
           <p className="font-heading" style={{ color: "#334B3A", fontSize: "2.5rem", lineHeight: 1.2, fontWeight: 500 }}>
-            Welcome HABibi — Where Art, Animals &amp; Well-being Create Connection
+            Welcome Biolivier — Where Art, Animals &amp; Well-being Create Connection
           </p>
           <p className="font-heading" style={{ color: "#5E6F52", fontSize: "1rem", marginTop: "6px", fontWeight: 400, fontStyle: "italic" }}>
-            "The powerful bond between all living things." — 400 italic
+            &ldquo;The powerful bond between all living things.&rdquo; — 400 italic
           </p>
         </div>
 
@@ -197,7 +197,7 @@ export default function ColorTestPage() {
             font-body — Montserrat — weights 400 / 500 / 600 / 700
           </p>
           <p className="font-body" style={{ color: "#2B2B26", fontSize: "1rem", lineHeight: 1.7, fontWeight: 400 }}>
-            HABibi packages are designed to fit each school and each student. They can be whole class or specific to particular students and learning needs. — 400 regular
+            Biolivier packages are designed to fit each child and teen. They can be one-to-one or shaped around specific confidence, connection, and growth needs. — 400 regular
           </p>
           <p className="font-body" style={{ color: "#2B2B26", fontSize: "0.875rem", marginTop: "8px", fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase" }}>
             FINE ART &amp; CREATIVITY — 600 all-caps eyebrow
@@ -213,7 +213,7 @@ export default function ColorTestPage() {
             font-script — Allura — weight 400 only — max ~8 words
           </p>
           <p className="font-script" style={{ color: "#B37352", fontSize: "2.25rem", lineHeight: 1.4 }}>
-            Create Connection and Healing.
+            Create Connection and Growth.
           </p>
           <p className="font-script" style={{ color: "#B98D87", fontSize: "1.75rem", lineHeight: 1.4, marginTop: "4px" }}>
             Where Art &amp; Animals Meet.
@@ -250,7 +250,7 @@ export default function ColorTestPage() {
             </BrandButton>
 
             <BrandButton variant="accent">
-              Welcome HABibi
+              Welcome Biolivier
             </BrandButton>
 
             <BrandButton variant="accent" leadingIcon={Sparkles} trailingIcon={ArrowRight}>
@@ -287,8 +287,8 @@ export default function ColorTestPage() {
             <Badge>Simple Portrait</Badge>
             <Badge>Something Special</Badge>
             <Badge>Remembrance</Badge>
-            <Badge variant="linen">HABibi for Homes</Badge>
-            <Badge variant="linen">HABibi for Education</Badge>
+            <Badge variant="linen">Biolivier for Homes</Badge>
+            <Badge variant="linen">Biolivier for Life Coaching</Badge>
             <Badge variant="sage">Active</Badge>
             <Badge>P0</Badge>
             <Badge variant="linen">P1</Badge>
@@ -305,14 +305,14 @@ export default function ColorTestPage() {
               <BrandCard>
                 <SectionEyebrow>Fine Art &amp; Creativity</SectionEyebrow>
                 <h3 className="font-heading" style={{ color: "#334B3A", fontSize: "1.5rem", margin: "12px 0 8px" }}>
-                  HABibi for Homes
+                  Biolivier for Homes
                 </h3>
                 <p style={{ color: "#5C5C54", fontSize: "0.875rem", lineHeight: 1.6 }}>
                   Custom pet portraits celebrating the animals at the heart of your family.
                 </p>
                 <div style={{ marginTop: "16px", display: "flex", gap: "8px" }}>
                   <Badge>Simple Portrait</Badge>
-                  <Badge variant="linen">From QAR 750</Badge>
+                  <Badge variant="linen">From QAR 2000</Badge>
                 </div>
               </BrandCard>
             </FadeIn>
@@ -321,10 +321,10 @@ export default function ColorTestPage() {
               <BrandCard bg="cream">
                 <SectionEyebrow>Animal Connection</SectionEyebrow>
                 <h3 className="font-heading" style={{ color: "#334B3A", fontSize: "1.5rem", margin: "12px 0 8px" }}>
-                  HABibi for Education
+                  Biolivier for Life Coaching
                 </h3>
                 <p style={{ color: "#5C5C54", fontSize: "0.875rem", lineHeight: 1.6 }}>
-                  Therapy quails meet the classroom — Math, Reading, Art &amp; Crafts programs.
+                  Gentle quails support confidence, calm expression, and creative growth.
                 </p>
                 <div style={{ marginTop: "16px" }}>
                   <BrandButton variant="primary" trailingIcon={ArrowRight}>
@@ -336,15 +336,15 @@ export default function ColorTestPage() {
 
             <FadeIn variant="scaleIn" delay={0.16}>
               <BrandCard href="/workshops">
-                <SectionEyebrow showHeart>Well-being &amp; Healing</SectionEyebrow>
+                <SectionEyebrow showHeart>Well-being &amp; Growth</SectionEyebrow>
                 <h3 className="font-heading" style={{ color: "#334B3A", fontSize: "1.5rem", margin: "12px 0 8px" }}>
-                  HABibi Workshops
+                  Biolivier Workshops
                 </h3>
                 <p style={{ color: "#5C5C54", fontSize: "0.875rem", lineHeight: 1.6 }}>
                   Watercolour, animal portraits, and mindfulness — this card links to /workshops.
                 </p>
                 <p style={{ color: "#8D9C7A", fontSize: "0.75rem", marginTop: "12px", fontStyle: "italic" }}>
-                  ↑ This card uses href="/workshops" — click to navigate.
+                  ↑ This card uses href=&quot;/workshops&quot; — click to navigate.
                 </p>
               </BrandCard>
             </FadeIn>
@@ -355,7 +355,7 @@ export default function ColorTestPage() {
         {/* ── Script accent line ──────────────────────────────────────── */}
         <div style={{ textAlign: "center", padding: "32px 0" }}>
           <p className="font-script" style={{ color: "#B37352", fontSize: "2.25rem" }}>
-            Create Connection and Healing.
+            Create Connection and Growth.
           </p>
         </div>
       </div>

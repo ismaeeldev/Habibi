@@ -33,7 +33,7 @@ export default function LoginPage() {
         router.push("/admin/leads");
         router.refresh();
       }
-    } catch (err) {
+    } catch {
       setError("An unexpected error occurred. Please try again.");
     } finally {
       setIsLoading(false);
@@ -53,7 +53,7 @@ export default function LoginPage() {
               Admin Login
             </h1>
             <p className="font-body text-xs text-ink-soft mb-8 text-center uppercase tracking-wider">
-              HABIBI MANAGEMENT PORTAL
+              BIOLIVIER MANAGEMENT PORTAL
             </p>
           </div>
 
@@ -77,7 +77,7 @@ export default function LoginPage() {
                   id="email"
                   type="email"
                   required
-                  placeholder="admin@habibi.com"
+                  placeholder="admin@biolivier.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="w-full pl-10 pr-4 py-2.5 border border-border-soft rounded-md bg-white text-ink font-body text-sm placeholder:text-ink-soft/40 focus:outline-none focus:ring-2 focus:ring-sage focus:border-sage transition-all"

@@ -3,6 +3,10 @@ import { NextResponse } from "next/server";
 import { writeFile, mkdir } from "fs/promises";
 import path from "path";
 
+function getErrorMessage(error: unknown, fallback: string) {
+  return error instanceof Error ? error.message : fallback;
+}
+
 export async function POST(request: Request) {
   const session = await auth();
   if (!session) {
@@ -38,8 +42,8 @@ export async function POST(request: Request) {
 
     const imageUrl = `/assets/shop/${filename}`;
     return NextResponse.json({ imageUrl });
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("Failed to upload product image:", error);
-    return new NextResponse(error.message || "Failed to upload image", { status: 500 });
+    return new NextResponse(getErrorMessage(error, "Failed to upload image"), { status: 500 });
   }
 }

@@ -32,7 +32,7 @@ export default async function ProtectedAdminLayout({
                 Claire Olivier
               </h2>
               <p className="font-body text-[10px] text-sage tracking-wider uppercase mt-1">
-                HABIBI Admin Portal
+                BIOLIVIER Admin Portal
               </p>
             </Link>
           </div>

@@ -58,7 +58,7 @@ export function StatCallout() {
               "md:text-6xl lg:text-7xl",
             ].join(" ")}
           >
-            The Bond Heals.
+            The Bond Connects.
           </p>
         </FadeIn>
 

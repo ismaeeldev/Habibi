@@ -49,7 +49,7 @@ export function LeadsTable({ initialLeads }: LeadsTableProps) {
       case "portrait-inquiry":
         return "Portrait Inquiry";
       case "school-program":
-        return "School Program";
+        return "Life Coaching";
       case "workshop-reservation":
         return "Workshop Reservation";
       case "general-question":
@@ -99,7 +99,7 @@ export function LeadsTable({ initialLeads }: LeadsTableProps) {
 
       // Also update selected lead if dialog is open
       setSelectedLead((prev) => (prev && prev.id === leadId ? { ...prev, status: newStatus } : prev));
-    } catch (err) {
+    } catch {
       setUpdateError("Failed to update status. Please try again.");
     } finally {
       setIsUpdating(false);

@@ -91,10 +91,10 @@ export function MobileNavDrawer({ id, onClose, pathname, links }: MobileNavDrawe
 
         {/* Header: logo + close */}
         <div className="flex items-center justify-between border-b border-border-soft px-5 py-4">
-          <Link href="/" onClick={onClose} aria-label="HABibi — back to home">
+          <Link href="/" onClick={onClose} aria-label="Biolivier for Gifts - back to home">
             <Image
               src="/assets/logo/habibi_logo.png"
-              alt="HABibi by Claire Olivier"
+              alt="Biolivier for Gifts"
               width={110}
               height={36}
               className="object-contain"

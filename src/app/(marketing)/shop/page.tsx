@@ -5,9 +5,9 @@ import { PageHero } from "@/components/layout/PageHero";
 import { ProductGrid } from "@/components/shop/ProductGrid";
 
 export const metadata: Metadata = {
-  title: "The HABibi Collection | Shop | Claire Olivier",
+  title: "The Biolivier Collection | Shop | Claire Olivier",
   description:
-    "Thoughtfully made, lovingly designed — browse the HABibi shop for tote bags, " +
+    "Thoughtfully made, lovingly designed — browse the Biolivier for Gifts shop for tote bags, " +
     "mugs, journals, cards, and more.",
 };
 
@@ -39,7 +39,7 @@ export default async function ShopPage() {
       {/* ── 1. Hero ─────────────────────────────────────────────────────── */}
       <PageHero
         eyebrow="SHOP"
-        title="The HABibi Collection"
+        title="The Biolivier Collection"
         subtitle="Thoughtfully made, lovingly designed."
         subtitleStyle="script"
         backgroundImage="/assets/shop/product-heritage.jpg"
