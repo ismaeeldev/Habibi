@@ -106,6 +106,7 @@ export function SimplePortraitCaseStudies() {
                 name={cs.name}
                 story={cs.story}
                 badge={cs.badge}
+                imageMode="fullArtwork"
               />
             </FadeIn>
           ))}

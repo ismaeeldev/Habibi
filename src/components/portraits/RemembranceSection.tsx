@@ -17,18 +17,21 @@ const TRIBUTES = [
     imageSrc:  "/assets/portraits/case-carlos.png",
     imageAlt:  "Remembrance portrait of Carlos",
     name:      "Carlos",
+    imageClassName: "object-cover object-top",
     sentiment: "His family brought every photograph they had — together, they and Claire rebuilt the face they missed into something they could keep close forever.",
   },
   {
     imageSrc:  "/assets/portraits/case-leen.png",
     imageAlt:  "Remembrance portrait of Leen",
     name:      "Leen",
+    imageClassName: "scale-125 object-cover object-center",
     sentiment: "Leen's portrait was a quiet gift between people who loved the same gentle soul — a way of holding her, still, between them.",
   },
   {
     imageSrc:  "/assets/portraits/case-stevie.png",
     imageAlt:  "Remembrance portrait of Stevie",
     name:      "Stevie",
+    imageClassName: "scale-125 object-cover object-center",
     sentiment: "Old and faded photographs were all Stevie's family had left; through careful restoration, Claire drew him back into colour and warmth.",
   },
 ] as const;
@@ -122,8 +125,9 @@ export function RemembranceSection() {
               variant="fadeUp"
               /* Longer stagger — calmer pacing suits the emotional tone */
               delay={STEP * 2 * (i + 1)}
+              className="h-full"
             >
-              <div className="flex flex-col items-center gap-4 rounded-lg border border-border-soft bg-cream/80 px-6 py-8 text-center shadow-[0_4px_20px_rgba(51,75,58,0.06)]">
+              <div className="flex h-full flex-col items-center gap-4 rounded-lg border border-border-soft bg-cream/80 px-6 py-8 text-center shadow-[0_4px_20px_rgba(51,75,58,0.06)]">
 
                 {/* Circular portrait image */}
                 <div className="relative h-32 w-32 overflow-hidden rounded-full border-2 border-border-soft">
@@ -131,7 +135,7 @@ export function RemembranceSection() {
                     src={tribute.imageSrc}
                     alt={tribute.imageAlt}
                     fill
-                    className="object-cover object-top"
+                    className={tribute.imageClassName}
                     unoptimized
                   />
                 </div>
@@ -142,7 +146,7 @@ export function RemembranceSection() {
                 </h3>
 
                 {/* Single-sentence tribute — italic, muted, warm */}
-                <p className="font-body text-sm italic leading-relaxed text-ink-soft">
+                <p className="flex-1 font-body text-sm italic leading-relaxed text-ink-soft">
                   {tribute.sentiment}
                 </p>
 

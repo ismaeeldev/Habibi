@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { motionTokens } from "@/lib/motion";
 import { Badge } from "@/components/ui/Badge";
+import { cn } from "@/lib/utils";
 
 /* THEME_GUIDE §6 shadow tokens */
 const SHADOW_CARD  = "0 8px 30px rgba(51,75,58,0.10)";
@@ -22,6 +23,7 @@ export interface CaseStudyGalleryCardProps {
   story: string;
   /** Medium/format label shown as a Badge, e.g. "A3 · Colour Pencil". */
   badge: string;
+  imageMode?: "cover" | "fullArtwork";
 }
 
 /* ── Component ───────────────────────────────────────────────────────────── */
@@ -42,8 +44,10 @@ export function CaseStudyGalleryCard({
   name,
   story,
   badge,
+  imageMode = "cover",
 }: CaseStudyGalleryCardProps) {
   const prefersReducedMotion = useReducedMotion();
+  const showFullArtwork = imageMode === "fullArtwork";
 
   return (
     <motion.div
@@ -58,18 +62,30 @@ export function CaseStudyGalleryCard({
        * overflow-hidden on the parent clips the image to the card's rounded-t.
        * object-top: keeps the subject's face in frame on narrow viewports.
        */}
-      <div className="relative h-64 w-full overflow-hidden">
+      <div
+        className={cn(
+          "relative w-full overflow-hidden",
+          showFullArtwork
+            ? "h-[22rem] bg-cream sm:h-[26rem] md:h-[24rem] lg:h-[28rem]"
+            : "h-64",
+        )}
+      >
         <Image
           src={imageSrc}
           alt={imageAlt}
           fill
-          className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105"
+          className={cn(
+            "transition-transform duration-500 ease-out group-hover:scale-105",
+            showFullArtwork
+              ? "object-contain object-center p-2"
+              : "object-cover object-top",
+          )}
           unoptimized
         />
       </div>
 
       {/* ── Content ────────────────────────────────────────────────────── */}
-      <div className="flex flex-1 flex-col gap-3 p-6">
+      <div className={cn("flex flex-1 flex-col", showFullArtwork ? "gap-2 p-4 md:p-5" : "gap-3 p-6")}>
 
         {/* Medium / format badge — sand variant — THEME_GUIDE §2 */}
         <Badge variant="sand">{badge}</Badge>
@@ -80,7 +96,12 @@ export function CaseStudyGalleryCard({
         </h3>
 
         {/* Paraphrased story — Montserrat, ink-soft — THEME_GUIDE §3 */}
-        <p className="flex-1 font-body text-sm leading-relaxed text-ink-soft">
+        <p
+          className={cn(
+            "flex-1 font-body text-sm text-ink-soft",
+            showFullArtwork ? "line-clamp-4 leading-normal md:line-clamp-5" : "leading-relaxed",
+          )}
+        >
           {story}
         </p>
 

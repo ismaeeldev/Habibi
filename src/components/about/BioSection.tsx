@@ -101,8 +101,8 @@ export function BioSection() {
                 }}
               >
                 <Image
-                  src="/assets/about/claire-falcon.jpg"
-                  alt="Claire with a falcon — reflecting her passion for the human-animal bond"
+                  src="/assets/about/about-falcon.jpg"
+                  alt="Falcon artwork by Claire Olivier"
                   fill
                   className="object-cover object-center"
                   sizes="(min-width: 1024px) 22vw, 45vw"
@@ -124,8 +124,8 @@ export function BioSection() {
                 }}
               >
                 <Image
-                  src="/assets/about/claire-cat-collage.jpg"
-                  alt="Claire with cats — a collage from her animal-assisted practice"
+                  src="/assets/about/about-grisette.jpg"
+                  alt="Graphite portrait of Grisette by Claire Olivier"
                   fill
                   className="object-cover object-center"
                   sizes="(min-width: 1024px) 20vw, 40vw"

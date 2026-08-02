@@ -51,8 +51,8 @@ const CASE_STUDIES = [
       "mugs — a fully coordinated expression of one remarkable personality.",
   },
   {
-    imageSrc: "/assets/portraits/case-closestfriend-1.png",
-    imageAlt: "Pastel portrait of a falcon and its teenage handler",
+    imageSrc: "/assets/portraits/case-closestfriend-4.png",
+    imageAlt: "Falcon artwork printed on a water bottle",
     name: "Closest Friend",
     badge: "A4 · Pastel",
     story:
@@ -63,8 +63,8 @@ const CASE_STUDIES = [
       "extraordinary by the story they carry.",
   },
   {
-    imageSrc: "/assets/portraits/case-daddysgirl-1.png",
-    imageAlt: "Portrait of a beloved twelve-year companion",
+    imageSrc: "/assets/shop/product-journal.jpg",
+    imageAlt: "Cat artwork printed on a planner",
     name: "Daddy's Girl",
     badge: "Custom · Full Merchandise Suite",
     story:
@@ -218,6 +218,7 @@ export function SomethingSpecialSection() {
                 name={cs.name}
                 story={cs.story}
                 badge={cs.badge}
+                imageMode="fullArtwork"
               />
             </FadeIn>
           ))}

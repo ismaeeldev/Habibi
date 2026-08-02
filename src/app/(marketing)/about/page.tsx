@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/layout/PageHero";
 import { BioSection } from "@/components/about/BioSection";
+import { CertificateSection } from "@/components/about/CertificateSection";
 import { MissionStatement } from "@/components/about/MissionStatement";
 import { SectionDivider } from "@/components/ui/SectionDivider";
 import { CTABanner } from "@/components/sections/CTABanner";
@@ -47,6 +48,8 @@ export default function AboutPage() {
        * Pull-quote verbatim from FEATURE_SRS §7.
        */}
       <BioSection />
+
+      <CertificateSection />
 
       {/* ── cream → sand wave transition ────────────────────────────────── */}
       <SectionDivider from="cream" to="sand" />

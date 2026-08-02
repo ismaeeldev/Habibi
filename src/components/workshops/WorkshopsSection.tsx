@@ -13,14 +13,14 @@ const STEP = motionTokens.staggerChildren;
  * decoded when rendered as React text nodes via {description}.
  *
  * Image filenames match actual files in /public/assets/workshops/:
- *   workshop-watercolour.png, workshop-animalportrait-1.png
+ *   seed-of-change.jpg, workshop-animalportrait-1.png
  */
 const WORKSHOPS = [
   {
     title: "Seeds of Change Creative Arts Kit",
-    image: "/assets/workshops/workshop-watercolour.png",
+    image: "/assets/workshops/seed-of-change.jpg",
     imageAlt:
-      "A child colouring a quail artwork during a creative arts session",
+      "Seeds of Change geometric watercolour artwork",
     description:
       "Seeds of Change pairs a creative arts kit with a free companion workshop. " +
       "Working through geometric botanical designs in watercolour and ink, " +
