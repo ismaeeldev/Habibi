@@ -1,5 +1,6 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Montserrat, Allura } from "next/font/google";
+import { PwaRegistrar } from "@/components/pwa/PwaRegistrar";
 import "./globals.css";
 
 /*
@@ -39,14 +40,36 @@ const allura = Allura({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXTAUTH_URL || "http://localhost:3000"),
+  applicationName: "Biolivier for Gifts",
   title: "Biolivier for Gifts | Claire Olivier",
   description:
     "Where Art, Animals and Well-being Create Connection. " +
     "Biolivier for Gifts offers animal-assisted life coaching programmes, " +
     "and bespoke pet portraiture — bringing heart and creativity " +
     "to families in Doha, Qatar.",
+  manifest: "/manifest.webmanifest",
   icons: {
-    icon: "/assets/logo/logo-icon.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/assets/pwa/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/assets/pwa/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [
+      {
+        url: "/assets/pwa/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+    shortcut: "/favicon.ico",
+  },
+  appleWebApp: {
+    capable: true,
+    title: "Biolivier",
+    statusBarStyle: "default",
+  },
+  formatDetection: {
+    telephone: false,
   },
   openGraph: {
     title: "Biolivier for Gifts | Claire Olivier",
@@ -69,6 +92,11 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  themeColor: "#334b3a",
+  colorScheme: "light",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -80,6 +108,7 @@ export default function RootLayout({
       className={`${cormorantGaramond.variable} ${montserrat.variable} ${allura.variable} h-full antialiased`}
     >
       <body className="font-body min-h-full flex flex-col bg-cream text-ink">
+        <PwaRegistrar />
         {children}
       </body>
     </html>
